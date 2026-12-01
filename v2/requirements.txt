@@ -1,0 +1,9 @@
+torch
+sentencepiece
+numpy
+pyarrow
+sacrebleu
+tqdm
+datasets
+transformers
+distro

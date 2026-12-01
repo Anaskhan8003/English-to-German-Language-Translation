@@ -11,3 +11,15 @@ venv/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LinguaAI v2 - local datasets and experiment artifacts
+/data/
+/v2/data/
+/v2/checkpoints/
+
+# Tokenizer training corpus (reproducible from source data)
+v2/tokenizer/tokenizer_corpus.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
